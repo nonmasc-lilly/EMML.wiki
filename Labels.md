@@ -10,7 +10,7 @@ this will compile to the following x86_64:
 ```assembly
 ; this is boilerplate that is always generated
 section .text
-  global _ start
+  global _start
 
 ; this is the start label defined in the program
 _start:
@@ -20,3 +20,7 @@ _start:
   mov rax, 60
   syscall
 ```
+
+As you can see labels are a 1 to 1 transformation
+
+see the page on jumps for how labels can become useful
