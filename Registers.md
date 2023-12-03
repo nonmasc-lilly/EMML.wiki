@@ -15,3 +15,14 @@ EXIT A
 ```
 
 which will set A to 10 and exit with whatever is in A, that being 10, checking on linux with echo $? will confirm that ten is returned.
+
+You may even set a register to another register:
+
+```
+LABEL _start
+REGISTER A 10
+REGISTER B A
+EXIT B
+```
+
+which will return 10.
