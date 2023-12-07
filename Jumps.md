@@ -26,3 +26,35 @@ EXIT 0
 without do_something defined will not link, but will compile.
 
 see the page on Labels for more info on labels
+
+***
+
+# Conditional jumps
+
+***
+
+in EMML you may compare statements with the "conditional jump" the syntax for such is as follows:
+
+```
+
+LABEL _start
+REGISTER A 5
+JUMP true IF A
+JUMP false
+
+LABEL true
+EXIT A
+
+LABEL false
+EXIT 5
+
+```
+
+this block of code checks if a is not zero, if so it exits with A, else it exits with 5.
+
+`jump if` statements take a label and an expression, if the expression evaluates non zero then the program jumps to the
+label provided.
+
+see the page on registers for more info on register values
+
+see the page on Labels for more info on labels
