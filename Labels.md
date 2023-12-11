@@ -23,4 +23,6 @@ _start:
 
 As you can see labels are a 1 to 1 transformation
 
+NOTE: labels must only be used in the root scope
+
 see the page on jumps for how labels can become useful
