@@ -18,3 +18,19 @@ LABEL _start START
 END
 ```
 
+In EMML there are four basic operations:
+- addition, represented by `ADD` or `+`
+- subtraction, represented by `SUB` or `-`
+- multiplication, represented by `MUL` or `*`
+- division, represented by `DIV` or `/`
+
+operations are of the form:
+
+`<operation> <expression> <expression>`
+
+i.e
+
+`+ 10 10` = 20
+
+
+
