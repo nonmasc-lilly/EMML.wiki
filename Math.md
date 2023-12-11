@@ -14,6 +14,7 @@ LABEL _start START
   SET x 10
   \ do calculation \
   SET y MUL 10 .MUL x x.
+  EXIT y
 END
 ```
 
