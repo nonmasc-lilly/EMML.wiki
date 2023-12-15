@@ -32,5 +32,8 @@ i.e
 
 `+ 10 10` = 20
 
+one thing to note is that + and - may take pointers
+(provided both arguments are pointers) while * and / will not
+
 
 
