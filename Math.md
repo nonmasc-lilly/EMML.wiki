@@ -35,5 +35,17 @@ i.e
 one thing to note is that + and - may take pointers
 (provided both arguments are pointers) while * and / will not
 
+there are also bitwise operations in EMML, these being
+- `OR`/`|`
+- `AND`/`&`
+- `XOR`/`^`
+- `NOT`/`~`
+
+`NOT` unlike other operations only takes one argument, that being an expression
+in conclusion it is of the form:
+
+`('NOT' | '~') <expression>`
+
+
 
 
