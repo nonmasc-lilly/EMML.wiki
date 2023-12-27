@@ -31,4 +31,20 @@ LABEL _start START
 END
 ```
 
+Another quirk to note, is that although EMML doesnt have semicolons to seperate statements
+it is not whitespace significant this means any spaces tabs or newlines do not effect the
+compiler in any way.
 
+```
+LABEL _start START EXIT 0 END
+```
+
+is the same as:
+
+```
+LABEL _start START
+  EXIT 0
+END
+```
+
+any formatting in this wiki is simply for aesthetic purposes
