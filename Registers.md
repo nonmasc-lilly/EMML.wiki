@@ -26,3 +26,35 @@ EXIT B
 ```
 
 which will return 10.
+
+The problem with these registers is that they overlap, so how best to pass variables between
+scopes? As of the most recent iteration we have added the `ARGGET` and `ARGSET` keywords in
+preparation for subroutines. `ARGSET` is of the following form
+
+```
+'ARGSET' (<expression> <= 6) 'ARGEND'
+```
+
+for example:
+
+```
+ARGSET 0 1 2 3 ARGEND
+```
+
+`ARGSET` sets the registers (in order) rdi, rsi, rdx, r10, r8, r9, this can also be used
+to load variables into a known place for ASM directives.
+
+`ARGGET` has the form of the following:
+
+```
+'ARGGET' <const int>
+```
+
+which will get the value of the register according to the passed index:
+
+0. rdi
+1. rsi
+2. rdx
+3. r10
+4. r8
+5. r9
